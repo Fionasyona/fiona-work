@@ -1,0 +1,116 @@
+/* Workout Logger page-specific background */
+body.workout-logger-page {
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.5),
+      rgba(0, 0, 0, 0.5)
+    ),
+    url('../assets/images/LoginPage-bg.png') no-repeat center center fixed;
+  background-size: cover;
+  animation: fadeInBg 1s ease-in-out;
+}
+
+/* Transparent navbar only for workout logger */
+body.workout-logger-page nav {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(6px);
+  transition: background 0.3s ease-in-out;
+}
+
+/* Container styling */
+body.workout-logger-page .workout-logger {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  animation: fadeInContent 0.8s ease-out;
+}
+
+.page-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 0.3rem;
+}
+
+.page-subtitle {
+  text-align: center;
+  color: #555;
+  margin-bottom: 2rem;
+}
+
+/* Form styling */
+.workout-form {
+  display: flex;
+  gap: 0.8rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.workout-form input {
+  flex: 1;
+  padding: 0.6rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.workout-form button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.workout-form button:hover {
+  background: #1d4ed8;
+}
+
+/* Workout cards */
+.workout-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.workout-card {
+  padding: 1rem;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.workout-card h3 {
+  margin-bottom: 0.3rem;
+}
+
+.workout-card button {
+  background: #dc2626;
+  color: white;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.workout-card button:hover {
+  background: #b91c1c;
+}
+
+/* Empty state */
+.empty-state {
+  text-align: center;
+  color: #777;
+}
+
+/* Animations */
+@keyframes fadeInBg {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeInContent {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
